@@ -24,9 +24,9 @@
       },
       "Google.GenAI": {
         "type": "Direct",
-        "requested": "[2.2.0, )",
-        "resolved": "2.2.0",
-        "contentHash": "WuVrdkPHU0M1uT67ONuChfsA9SqLVqYT8TpcVD2BuKxrO40H/MjR20OJ4Pyuqh6SOxVcTv3Ta5FcFBw40Sm5bg==",
+        "requested": "[2.3.0, )",
+        "resolved": "2.3.0",
+        "contentHash": "OKBIJdjUVhAWjjY4mmsVq9FvNq8xRcmwngyiqT4BRZhB5v0N2hnbc0l/orwiNnkgMzrKjAZoBRv1uBVdtivd7g==",
         "dependencies": {
           "Google.Apis.Auth": "1.69.0",
           "Microsoft.Extensions.AI.Abstractions": "10.6.0",
@@ -53,9 +53,9 @@
       },
       "SlackNet": {
         "type": "Direct",
-        "requested": "[0.20.0, )",
-        "resolved": "0.20.0",
-        "contentHash": "zUiI8Dls/fIIi+fbTq1IDOx9lKbCJYyDVnuJ307v2u0vbg86tlUWYg8xrKCuGGOXE6mFutRIWg0+f9NEk8IBmA==",
+        "requested": "[0.20.1, )",
+        "resolved": "0.20.1",
+        "contentHash": "kZ4QdWaEHZFU2CjL1DV1ZfiERt8c+feaGqaj4Hh2wB6i2JZ5xRE08+K9yZ513z9eN6tFMqtD9C/1rGDD0VaBRQ==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
           "System.Reactive": "6.0.1"

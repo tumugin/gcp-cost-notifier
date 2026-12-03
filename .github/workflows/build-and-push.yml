@@ -39,7 +39,7 @@ jobs:
             type=sha,prefix=sha-
 
       - name: Setup Pack CLI
-        uses: buildpacks/github-actions/setup-pack@0f33674a6e9aaddbdce74e58983bc1812871453e # v6.2.4
+        uses: buildpacks/github-actions/setup-pack@7078125d8e32d4e192e8d06eefc2fc3a76eb16ad # v6.2.5
         with:
           pack-version: 0.40.11
 
