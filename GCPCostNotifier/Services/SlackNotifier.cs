@@ -14,7 +14,7 @@ public class SlackNotifier(
 {
     private ISlackApiClient CreateSlackApiClient() =>
         new SlackServiceBuilder()
-            .UseHttp(services => Default.Http(services.GetJsonSettings(), getHttpClient: () => httpClient))
+            .UseHttpClient(_ => httpClient)
             .GetApiClient();
 
     public async Task NotifyDailyResultAsync(
